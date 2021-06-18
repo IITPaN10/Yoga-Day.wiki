@@ -1,0 +1,1 @@
+Yoga Day is celebrated on 21st June (every year)!
